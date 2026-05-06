@@ -1,4 +1,4 @@
-﻿# Mammogram Fourier Analysis Lab
+# Mammogram Fourier Analysis Lab
 
 A PHP 8.x and MySQL 8.0 research portal based on the paper **"Fourier Transform Based Early Detection of Breast Cancer by Mammogram Image Processing"** by Fatmah ElZahra, Ameena Hateem, Mussab Mohammad, and Mohammed Tarique.
 
