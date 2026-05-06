@@ -1,0 +1,21 @@
+{
+  "name": "musaabhasan/mammogram-fourier-analysis-lab",
+  "description": "PHP/MySQL research portal based on Fourier transform mammogram image processing for early breast cancer detection.",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": "^8.2",
+    "ext-json": "*",
+    "ext-pdo": "*",
+    "ext-pdo_mysql": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "MammogramLab\\": "src/"
+    }
+  },
+  "scripts": {
+    "lint": "php -d display_errors=1 bin/lint.php",
+    "test": "php -d display_errors=1 bin/test.php"
+  }
+}
